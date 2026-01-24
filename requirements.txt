@@ -1,0 +1,6 @@
+Django
+celery
+django-celery-beat
+drf-yasg
+python-dotenv
+pika
